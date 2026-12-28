@@ -31,14 +31,13 @@ The project work is organized into the following five sequential sprints. The sp
 
 Fill in dates from your development history. Do not estimate dates just to complete the table.
 
-
-| Sprint	|Start date|	End date|	Review | demo date|
+| Sprint | Start date | End date | Review / demo date |
 |---|---|---|---|
-|Sprint 1	|05-11-2026	|16-11-2026	|16-11-2026|
-|Sprint 2	|17-11-2026	|28-11-2026	|28-11-2026|
-|Sprint 3	|29-11-2026	|10-12-2026	|10-12-2026|
-|Sprint 4	|11-12-2026	|20-12-2026	|20-12-2026|
-|Sprint 5	|21-12-2026	|28-12-2026	|28-12-2026|
+| Sprint 1 | 05-11-2026 | 15-11-2026 | 15-11-2026 |
+| Sprint 2 | 16-11-2026 | 26-11-2026 | 26-11-2026 |
+| Sprint 3 | 27-11-2026 | 07-12-2026 | 07-12-2026 |
+| Sprint 4 | 08-12-2026 | 18-12-2026 | 18-12-2026 |
+| Sprint 5 | 19-12-2026 | 28-12-2026 | 28-12-2026 |
 
 ## 5. Final Submission Checklist
 
