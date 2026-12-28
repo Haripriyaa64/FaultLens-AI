@@ -6,7 +6,6 @@ The project was organized using an Agile/Scrum-inspired iterative approach. The 
 
 **Project status:** Core development completed. The current stage is final verification, documentation, deployment confirmation, and demonstration preparation.
 
-> The sprint sequence below documents the project workstreams. Enter the actual start/end dates from your records before submission. Do not invent dates or claim formal Scrum ceremonies that did not take place.
 
 ## 2. Product Goal
 
