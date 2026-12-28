@@ -1,175 +1,287 @@
-<<<<<<< HEAD
-# React + TypeScript + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-=======
 # FaultLens AI
-### Intelligent Bug Diagnosis & Fix Recommendation Platform
+### Intelligent Bug Diagnosis & AI-Powered Fix Recommendation Platform
 
-FaultLens AI is an AI-powered platform designed to help developers analyze software bugs, identify probable root causes, detect duplicate defects, and receive intelligent fix recommendations.
+<p align="center">
+  <b>Making Software Debugging Smarter, Faster, and Evidence-Driven</b>
+</p>
 
-The platform combines Retrieval-Augmented Generation (RAG), semantic search, vector embeddings, and multi-agent AI workflows to make software debugging more efficient and evidence-driven.
+FaultLens AI is an intelligent software defect analysis platform designed to help developers understand, investigate, and resolve software bugs more efficiently.
+
+By combining **Retrieval-Augmented Generation (RAG), semantic search, vector embeddings, and multi-agent AI workflows**, FaultLens AI analyzes bug reports, stack traces, and error logs to identify probable root causes, discover similar historical defects, and generate context-aware fix recommendations.
+
+Instead of relying entirely on manual debugging or generic AI responses, FaultLens AI aims to provide **evidence-backed debugging intelligence** by connecting current software issues with relevant historical defect information.
+
+> **Project Status:** 🚧 Under Active Development  
+> The architecture, features, and technologies described in this repository represent the planned implementation and are subject to change as development progresses.
+
+---
 
 ## 🎯 Project Objective
 
-To develop an intelligent bug diagnosis system that analyzes bug reports, stack traces, and error logs, retrieves relevant historical defects, and generates context-aware recommendations to assist developers in resolving software issues.
+The primary objective of FaultLens AI is to develop an intelligent debugging assistant that transforms unstructured bug reports and error logs into actionable software defect insights.
+
+The platform aims to:
+
+- Analyze software bug reports, stack traces, and runtime errors.
+- Identify probable root causes of software defects.
+- Detect duplicate and semantically similar bug reports.
+- Retrieve relevant historical defects and technical evidence.
+- Generate intelligent, context-aware fix recommendations.
+- Assist developers in reducing debugging time and improving software reliability.
+
+---
 
 ## ✨ Key Features
 
-- **Intelligent Bug Analysis:** Analyze bug descriptions, stack traces, and error logs.
-- **Root Cause Detection:** Identify probable causes of software defects.
-- **Duplicate Bug Detection:** Find semantically similar historical bug reports.
-- **AI Fix Recommendations:** Suggest potential solutions based on retrieved evidence.
-- **Historical Defect Knowledge Base:** Build a searchable collection of public software defect reports.
-- **Multi-Agent Architecture:** Use specialized AI agents for different diagnosis tasks.
+### 🔍 Intelligent Bug Analysis
+Analyze bug descriptions, stack traces, exceptions, and error logs to understand the nature of a software defect and extract relevant diagnostic information.
 
-## 🏗️ Proposed Architecture
+### 🧠 AI-Powered Root Cause Analysis
+Identify probable causes of software failures using contextual reasoning, error patterns, and retrieved historical defect information.
 
-Developer → React Frontend → FastAPI Backend → Bug Processing Pipeline → AI Intelligence Engine → Diagnosis Results
+### 🔗 Semantic Duplicate Bug Detection
+Discover similar or duplicate bug reports using text embeddings and vector-based similarity search, even when the reports use different wording.
 
-The AI Intelligence Engine consists of:
+### 💡 Intelligent Fix Recommendations
+Generate potential remediation strategies by combining AI reasoning with relevant historical bug reports, technical evidence, and error context.
 
-1. Triage Agent
-2. Log Analysis Agent
-3. Root Cause Analysis Agent
-4. Duplicate Detection Agent
-5. Remediation Agent
+### 📚 Historical Defect Knowledge Base
+Build a searchable defect knowledge base using publicly available software issue trackers and bug datasets.
 
-The system will use RAG to retrieve relevant historical defects and provide evidence-backed recommendations.
+### 🤖 Multi-Agent AI Diagnosis
+Use specialized AI agents to perform different stages of debugging, including issue triage, log analysis, root cause investigation, duplicate detection, and remediation.
 
-## 🛠️ Proposed Technology Stack
+### 📊 Evidence-Driven Diagnosis
+Present diagnosis results alongside retrieved references, similarity matches, and supporting evidence to help developers evaluate the recommendations.
+
+---
+
+## 🏗️ System Architecture
+
+FaultLens AI follows a modular architecture that separates user interaction, backend processing, AI intelligence, and historical defect retrieval.
+
+```mermaid
+flowchart TD
+    A[Developer] --> B[React Frontend]
+    B --> C[FastAPI Backend]
+    C --> D[Bug Report Processing]
+    D --> E[AI Diagnosis Pipeline]
+
+    E --> F[Triage Agent]
+    E --> G[Log Analysis Agent]
+    E --> H[Root Cause Analysis Agent]
+    E --> I[Duplicate Detection Agent]
+    E --> J[Remediation Agent]
+
+    F --> K[RAG Retrieval Engine]
+    G --> K
+    H --> K
+    I --> K
+    J --> K
+
+    K --> L[Historical Defect Knowledge Base]
+    L --> M[Vector Search and Similarity Matching]
+
+    M --> N[Evidence-Based Diagnosis]
+    N --> O[Fix Recommendations]
+    O --> P[Frontend Results Dashboard]
+```
+
+### Core AI Components
+
+| Component | Responsibility |
+|---|---|
+| Triage Agent | Classifies bug reports and identifies issue categories |
+| Log Analysis Agent | Extracts errors, exceptions, and relevant patterns from logs |
+| Root Cause Analysis Agent | Investigates probable causes using context and retrieved evidence |
+| Duplicate Detection Agent | Identifies similar historical defects using semantic similarity |
+| Remediation Agent | Generates potential fixes and debugging strategies |
+| RAG Engine | Retrieves relevant historical defects and supporting technical information |
+
+---
+
+## 🔄 How FaultLens AI Works
+
+The proposed diagnosis pipeline follows these steps:
+
+1. **Issue Submission:** A developer submits a bug description, stack trace, error log, or relevant diagnostic information.
+2. **Input Processing:** The system validates the input and extracts useful information such as error messages, exceptions, and contextual details.
+3. **Bug Triage:** The triage agent categorizes the issue and identifies its diagnostic requirements.
+4. **Log Analysis:** The log analysis agent examines the submitted traces and error patterns to identify potential failure points.
+5. **Knowledge Retrieval:** The RAG engine searches the historical defect knowledge base using semantic embeddings and similarity-based retrieval.
+6. **Root Cause Investigation:** The root cause agent analyzes the issue using the original input, retrieved defect reports, and relevant evidence.
+7. **Duplicate Detection:** The duplicate detection agent identifies potentially related or previously reported defects.
+8. **Fix Recommendation:** The remediation agent generates possible debugging steps and solutions based on the diagnosis.
+9. **Result Presentation:** The frontend displays the probable root cause, related defects, diagnostic evidence, and recommended remediation strategies.
+
+---
+
+## 🛠️ Technology Stack
+
+The following technologies are proposed for the platform.
 
 | Technology | Purpose |
 |---|---|
-| React + TypeScript | Frontend |
-| Tailwind CSS | UI styling |
-| Python + FastAPI | Backend APIs |
-| PostgreSQL + pgvector | Database and vector search |
-| Redis + Celery | Background processing |
-| Sentence Transformers | Text embeddings |
-| LangGraph | Multi-agent orchestration |
-| PyTorch | Machine learning |
-| Docker | Containerization |
-| Pytest | Backend testing |
+| React + TypeScript | Interactive frontend and dashboard |
+| Vite | Frontend development and build tooling |
+| Tailwind CSS | Responsive UI styling |
+| Python | AI and backend development |
+| FastAPI | Backend API development |
+| PostgreSQL | Structured data storage |
+| pgvector | Vector storage and semantic similarity search |
+| Sentence Transformers | Text embeddings and semantic representations |
+| LangGraph | Multi-agent workflow orchestration |
+| PyTorch | Machine learning framework |
+| Redis | Caching and task coordination |
+| Celery | Asynchronous background processing |
+| Docker | Containerization and deployment |
+| Pytest | Backend testing and validation |
 
-## 🔄 Proposed Workflow
+---
 
-1. Developer submits a bug report, stack trace, or log file.
-2. System validates and processes the submitted information.
-3. Triage and log analysis agents examine the issue.
-4. Historical defect knowledge base is searched using semantic retrieval.
-5. Root cause and duplicate detection agents analyze the results.
-6. Remediation agent generates potential fix recommendations.
-7. Diagnosis results and supporting evidence are presented to the developer.
+## 📚 Historical Defect Data Sources
 
-## 📚 Planned Historical Data Sources
+FaultLens AI plans to leverage publicly available software defect information to build its historical knowledge base.
 
-- Mozilla Bugzilla
-- Apache Jira
-- Eclipse Bugzilla
+Potential sources include:
+
+- [Mozilla Bugzilla](https://bugzilla.mozilla.org/)
+- [Apache Jira](https://issues.apache.org/jira/)
+- [Eclipse Bugzilla](https://bugs.eclipse.org/bugs/)
 - Public software defect datasets
+- Open-source repository issue trackers
 
-## 📁 Initial Project Structure
+These sources can provide historical bug descriptions, error reports, issue discussions, resolution details, and related technical information.
+
+---
+
+## 📁 Project Structure
+
+The proposed project structure is designed to support modular development, testing, and future scalability.
 
 ```text
 FaultLens-AI/
 │
 ├── frontend/
-├── backend/
-├── ai_engine/
-├── datasets/
-├── infrastructure/
-├── docs/
-├── tests/
+│   ├── src/
+│   ├── public/
+│   ├── components/
+│   └── package.json
 │
+├── backend/
+│   ├── app/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   ├── models/
+│   │   └── main.py
+│   └── requirements.txt
+│
+├── ai_engine/
+│   ├── agents/
+│   ├── rag/
+│   ├── embeddings/
+│   ├── retrieval/
+│   └── diagnosis/
+│
+├── datasets/
+│   └── README.md
+│
+├── infrastructure/
+│   ├── docker/
+│   └── deployment/
+│
+├── docs/
+│   ├── SYSTEM_ARCHITECTURE.md
+│   ├── TECH_STACK.md
+│   └── DEVELOPMENT_ROADMAP.md
+│
+├── tests/
+│   ├── backend/
+│   └── ai_engine/
+│
+├── .gitignore
 ├── README.md
-├── SYSTEM_ARCHITECTURE.md
-├── TECH_STACK.md
-├── DEVELOPMENT_ROADMAP.md
-└── .gitignore
+└── LICENSE
 ```
 
-## 🚀 Development Status
+---
 
-**Current Phase:** Project Planning and Architecture Design
+## 🚀 Development Roadmap
 
-The platform is under active development. Features and architecture described above represent the proposed implementation.
+FaultLens AI is being developed incrementally, with a focus on building a functional foundation before introducing advanced AI capabilities.
 
+### Phase 1: Foundation
+- [ ] Set up React + TypeScript frontend
+- [ ] Design the debugging dashboard
+- [ ] Initialize FastAPI backend
+- [ ] Define API contracts and data models
+- [ ] Implement bug report submission
 
-## 📌 Vision
+### Phase 2: Bug Intelligence
+- [ ] Implement bug report preprocessing
+- [ ] Develop stack trace and log analysis
+- [ ] Integrate text embedding generation
+- [ ] Build semantic defect retrieval
+- [ ] Create the historical defect knowledge base
 
-To make software debugging smarter, faster, and more reliable through AI-powered defect intelligence.
+### Phase 3: AI Diagnosis
+- [ ] Implement RAG-based diagnosis
+- [ ] Develop root cause analysis workflow
+- [ ] Implement duplicate bug detection
+- [ ] Generate context-aware fix recommendations
+- [ ] Integrate multi-agent workflows using LangGraph
 
->>>>>>> 5327053fb9a8bb1c91f7c73290b032313701663a
+### Phase 4: Evaluation and Testing
+- [ ] Evaluate semantic retrieval quality
+- [ ] Test root cause prediction accuracy
+- [ ] Validate fix recommendations against historical resolutions
+- [ ] Add backend and AI pipeline tests
+- [ ] Improve response quality and reliability
+
+### Phase 5: Deployment and Optimization
+- [ ] Containerize the application using Docker
+- [ ] Optimize retrieval and diagnosis performance
+- [ ] Deploy frontend and backend
+- [ ] Add monitoring and error handling
+- [ ] Document the complete system
+
+---
+
+## 🔬 Research and Engineering Focus
+
+FaultLens AI explores the intersection of:
+
+- Artificial Intelligence for Software Engineering (AI4SE)
+- Automated Software Bug Diagnosis
+- Retrieval-Augmented Generation (RAG)
+- Semantic Search and Information Retrieval
+- Multi-Agent AI Systems
+- Software Defect Prediction and Analysis
+- Intelligent Developer Assistance
+
+The platform is intended to go beyond conventional chatbot-based debugging by grounding its recommendations in retrieved software defect information and relevant technical evidence.
+
+---
+
+## 🌟 Project Vision
+
+To build an intelligent software debugging platform that helps developers move from error identification to root cause understanding and actionable remediation.
+
+**FaultLens AI aims to make debugging more intelligent, explainable, and evidence-driven.**
+
+---
+
+## 👩‍💻 Author
+
+**Haripriya Pawar**
+
+Computer Science & Engineering | AI/ML | Cloud Computing | Full-Stack Development
+
+GitHub: [Haripriyaa64](https://github.com/Haripriyaa64)
+
+---
+
+## 📌 Disclaimer
+
+FaultLens AI is an AI-assisted debugging platform under development. Its diagnosis results and fix recommendations are intended to support developers and should be validated before implementation in production software.
+
