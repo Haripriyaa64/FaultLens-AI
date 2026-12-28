@@ -1,0 +1,74 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #e8eaf3;
+  background: #080b14;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #080b14;
+}
+
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+::selection { background: #7157ff55; color: white; }
+
+::-webkit-scrollbar { width: 7px; }
+::-webkit-scrollbar-track { background: #0b0f1b; }
+::-webkit-scrollbar-thumb { background: #252c40; border-radius: 10px; }
+
+.panel {
+  background: linear-gradient(145deg, #111827, #0e1421);
+  border: 1px solid #202a3d;
+  border-radius: 16px;
+}
+
+.muted { color: #8993a8; }
+.gradient-text {
+  background: linear-gradient(90deg, #a78bfa, #60a5fa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.input-field {
+  width: 100%;
+  background: #0a1020;
+  border: 1px solid #29334a;
+  color: #e8eaf3;
+  border-radius: 10px;
+  padding: 12px 14px;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.input-field:focus {
+  border-color: #8065ff;
+  box-shadow: 0 0 0 3px #8065ff20;
+}
+
+.input-field::placeholder { color: #657087; }
+
+@media (max-width: 768px) {
+  .app-sidebar { width: 76px !important; }
+  .app-sidebar .nav-label,
+  .app-sidebar .brand-label,
+  .app-sidebar .sidebar-footer { display: none; }
+  .app-main { margin-left: 76px !important; }
+  .page-content { padding: 18px !important; }
+}
