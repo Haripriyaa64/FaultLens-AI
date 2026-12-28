@@ -1,18 +1,13 @@
 # FaultLens AI
 ### Intelligent Bug Diagnosis & AI-Powered Fix Recommendation Platform
 
-<p align="center">
-  <b>Making Software Debugging Smarter, Faster, and Evidence-Driven</b>
-</p>
+
 
 FaultLens AI is an intelligent software defect analysis platform designed to help developers understand, investigate, and resolve software bugs more efficiently.
 
 By combining **Retrieval-Augmented Generation (RAG), semantic search, vector embeddings, and multi-agent AI workflows**, FaultLens AI analyzes bug reports, stack traces, and error logs to identify probable root causes, discover similar historical defects, and generate context-aware fix recommendations.
 
 Instead of relying entirely on manual debugging or generic AI responses, FaultLens AI aims to provide **evidence-backed debugging intelligence** by connecting current software issues with relevant historical defect information.
-
-> **Project Status:** 🚧 Under Active Development  
-> The architecture, features, and technologies described in this repository represent the planned implementation and are subject to change as development progresses.
 
 ---
 
